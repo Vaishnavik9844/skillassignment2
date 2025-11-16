@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog — Namma Kudla</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Namma Kudla</a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="guide.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="btn small">Contact</a>
+    </nav>
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section-heading">
+    <h1>Travel Stories & Insights</h1>
+    <p class="muted">Read experiences from locals and travellers in Kudla.</p>
+  </section>
+
+  <section class="posts-grid">
+    <!-- Post 1 -->
+    <article class="post">
+      <img src="https://images.unsplash.com/photo-1505765058592-7336f0c782f9?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=4f2e67df6fb7a2d9e0980b3ef2b7f6c9" alt="">
+      <div class="post-body">
+        <h2>Sunrise at Panambur: A Photo Walk</h2>
+        <div class="meta">By Anitha • 7 Nov 2025</div>
+        <p>Early mornings at Panambur are magical — fishermen, fresh breakfast hawkers and calm seas. Here’s a short photo walk...</p>
+        <a class="read-more" href="#">Continue reading →</a>
+        <div class="comments" data-post="post1">
+          <h4>Comments</h4>
+          <ul class="comment-list"></ul>
+          <form class="comment-form" data-post="post1">
+            <input name="name" placeholder="Your name" required>
+            <textarea name="comment" rows="2" placeholder="Add a comment..." required></textarea>
+            <button class="btn small">Post</button>
+          </form>
+        </div>
+      </div>
+    </article>
+
+    <!-- Post 2 -->
+    <article class="post">
+      <img src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=2e047e9d0b4b73f8d2b4f9f1ee04f7d1" alt="">
+      <div class="post-body">
+        <h2>Kudla Eats: The Best Seafood Stalls</h2>
+        <div class="meta">By Rohit • 3 Nov 2025</div>
+        <p>From Kori Rotti to fish curries — a quick list of local favourites you can try in one day.</p>
+        <a class="read-more" href="#">Continue reading →</a>
+        <div class="comments" data-post="post2">
+          <h4>Comments</h4>
+          <ul class="comment-list"></ul>
+          <form class="comment-form" data-post="post2">
+            <input name="name" placeholder="Your name" required>
+            <textarea name="comment" rows="2" placeholder="Add a comment..." required></textarea>
+            <button class="btn small">Post</button>
+          </form>
+        </div>
+      </div>
+    </article>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h3>Namma Kudla</h3><p>Built by vaishnavi</p></div>
+    <div><h4>Quick Links</h4><a href="index.html">Home</a> <a href="destinations.html">Destinations</a></div>
+    <div><h4>Contact</h4><p>Email: <a href="mailto:vaishnavik9844@gmail.com">vaishnavik9844@gmail.com</a></p></div>
+  </div>
+  <div class="container copyright"><small>© <span id="year2"></span> Namma Kudla</small></div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
